@@ -92,8 +92,7 @@ const toSlug = (value) =>
   return data.crew;
 };
 const crewMembers = loadCrewData();
-console.log(crewMembers);
-  ```
+console.log(crewMembers);```
 this failed because fetch() does not return data immediately.
 
 It returns a Promise, which is like a “Im going to give you the burger” instead of immediately "handing us the burger"
