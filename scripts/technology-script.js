@@ -11,7 +11,10 @@ const toSlug = (value) =>
 
 const renderTechnology = (technology) => {
   techInfo.innerHTML = `
-          <h2>${technology.name}</h2>
+          <h2>
+          <span class="translucent">The terminology...</span>
+          <span class="translucent"> ${technology.name}</span>
+         </h2>
           <p>
           ${technology.description}
           </p>`;
