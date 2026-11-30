@@ -34,8 +34,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [Space tourism repo](https://github.com/rayaatta/space-tourism-website-main)
+- Live Site URL: [Space tourism site](https://rayaatta.github.io/space-tourism-website-main/)
 
 ## My process
 
