@@ -3,7 +3,7 @@ const closeBtn = document.querySelector('.close-menu');
 const nav = document.querySelector('.nav');
 // nav button shenanigans
 menuButton.addEventListener('click', () => {
-    nav.classList.toggle('active');
+    nav.classList.add('active');
   menuButton.setAttribute('aria-expanded', 'true');
 });
 closeBtn.addEventListener('click', () => {
