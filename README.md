@@ -85,14 +85,15 @@ const toSlug = (value) =>
     **5**: Mission successful ~slug generated
 * **how to use ```js fetch()``` properly**
   At first,I tried it without async and await as a raw function and had failed to get the data into my global variables.
-  ```js
+  
+```js
   const loadCrewData = () => {
   const response = fetch("./data.json");
   const data =response.json();
-  return data.crew;
-};
-const crewMembers = loadCrewData();
-console.log(crewMembers);```
+  return data.crew};
+  const crewMembers = loadCrewData();
+  console.log(crewMembers);
+```
 this failed because fetch() does not return data immediately.
 
 It returns a Promise, which is like a “Im going to give you the burger” instead of immediately "handing us the burger"
