@@ -132,17 +132,17 @@ I loved doing this project using vanilla js  and i think I would like to redo or
 
 ### AI Collaboration
 I used ChatGPT,and Copilot.
-**Copilot**-inline code suggestions especially since i had four javascript file and the major differences were recurring words like,destiantion,technology...so it helped me a lot not to die in the boring part of the project replacing words.
+**Copilot**-inline code suggestions especially since i had four javascript files and the major differences were recurring words like,destination,technology...so it helped me a lot not to die in the boring part of the project replacing words.
 **ChatGpt**-It helped me while debugging my code to point out potential sources of error...btw i didnt know live server could glitch..thatnks to GPT im now aware.
 
 
 ## Author
 
-- Website - [Raya Atta](https://www.your-site.com)
+- Website - [Raya Atta](https://rayaatta.github.io/My-portfolio/)
 - Frontend Mentor - [@Rayaatta](https://www.frontendmentor.io/profile/rayaatta)
 
 ## Acknowledgments
-I would like to thank web dev simplified because i learnt how to use JSON files from their video.
-WEb dev simplified is a youtube cannel so,you can check it out
+I would like to thank web dev simplified on youtube because i learnt how to use JSON files from their video.
+WEb dev simplified is a youtube channel so,you can check it out
 .
 HAPPY CODING
