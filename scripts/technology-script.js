@@ -21,7 +21,7 @@ const renderTechnology = (technology) => {
     technologyImageContainer.innerHTML = `
         <picture>
           <source media="(min-width: 1024px)" srcset="${technology.images.portrait}">
-          <img src="${technology.images.landscape}" alt="space capsule with earth in the background">
+          <img src="${technology.images.landscape}" alt="${technology.name}">
         </picture>`;
 };
 
